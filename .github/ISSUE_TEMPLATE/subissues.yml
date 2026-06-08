@@ -1,0 +1,61 @@
+name: Sub-issue técnica
+description: Trabajo técnico asociado a una issue padre de producto.
+title: "[Sub-issue] "
+body:
+  - type: input
+    id: parent_issue
+    attributes:
+      label: Issue padre
+      description: Link a la issue padre de producto.
+      placeholder: "https://github.com/PacearRun/pacear-run/issues/123"
+    validations:
+      required: true
+
+  - type: textarea
+    id: technical_objective
+    attributes:
+      label: Objetivo técnico
+      description: Qué se busca resolver técnicamente con esta sub-issue.
+      placeholder: "Crear endpoint de login para organizadores."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+      description: Detallá qué sí incluye esta sub-issue.
+      placeholder: |
+        - Crear endpoint para iniciar sesión.
+        - Validar credenciales.
+        - Devolver errores controlados.
+    validations:
+      required: true
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Fuera de alcance
+      description: Detallá qué no se va a resolver en esta sub-issue, aunque esté relacionado.
+      placeholder: |
+        - Registro de usuarios nuevos.
+        - Recuperación de contraseña.
+        - Cambios visuales en frontend.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tests_to_implement
+    attributes:
+      label: Tests a implementar
+      description: Listá los tests que deberían cubrir esta sub-issue.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notas
+      description: Contexto adicional, dependencias, bloqueos o decisiones técnicas.
