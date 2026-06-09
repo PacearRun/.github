@@ -9,7 +9,7 @@ body:
       description: Link a la issue padre de producto.
       placeholder: "https://github.com/PacearRun/pacear-run/issues/123"
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: technical_objective
@@ -18,7 +18,7 @@ body:
       description: Qué se busca resolver técnicamente con esta sub-issue.
       placeholder: "Crear endpoint de login para organizadores."
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: scope
@@ -30,7 +30,7 @@ body:
         - Validar credenciales.
         - Devolver errores controlados.
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: out_of_scope
@@ -42,7 +42,7 @@ body:
         - Recuperación de contraseña.
         - Cambios visuales en frontend.
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: tests_to_implement
@@ -52,7 +52,7 @@ body:
       value: |
         - [ ] 
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: notes
